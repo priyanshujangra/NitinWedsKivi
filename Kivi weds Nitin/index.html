@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Wedding Photo Gallery</h1>
+
+<div class="container">
+    <div class="card-1">
+        <h2>Engagement Pictures</h2>
+        
+        <button onclick="openLink('https:photos.app.goo.gl/vuqLCAvuoMZuJNyL9')">View</button>
+    </div>
+
+    <div class="card-2">
+        <h2>Groom Side Pictures</h2>
+        <button><a href="index3.html">View</a></button>
+    </div>
+
+    <div class="card-3">
+        <h2>Bride Side Pictures</h2>
+        <button><a href="index2.html">View</a></button>
+    </div>
+</div>
+
+<br>
+<div class="music" onclick="toggleMusic()">🎵 Music</div>
+<audio id="bgm" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio><script>
+function openLink(url) {
+    window.open(url, "_blank");
+}
+
+function toggleMusic(){
+let m=document.getElementById('bgm')
+m.paused?m.play():m.pause()
+}
+</script>
+
+</body>
+</html>
